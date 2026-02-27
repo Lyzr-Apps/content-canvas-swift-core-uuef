@@ -1,0 +1,100 @@
+{
+  "agent_name": "SEO Analysis Agent",
+  "agent_id": "69a1d4c3030dec256cffea39",
+  "description": "Performs comprehensive SEO analysis on provided URLs or content text. Evaluates keyword density, meta tag quality, content structure, readability, competitive keyword opportunities, and on-page SEO factors. Returns a structured report with scores and actionable improvement recommendations.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "overall_score": "number",
+    "keyword_analysis": {
+      "primary_keywords": [
+        {
+          "keyword": "string",
+          "density": "string",
+          "relevance": "string"
+        }
+      ],
+      "secondary_keywords": [
+        {
+          "keyword": "string",
+          "density": "string",
+          "relevance": "string"
+        }
+      ]
+    },
+    "meta_evaluation": {
+      "title_tag": {
+        "status": "string",
+        "recommendation": "string"
+      },
+      "meta_description": {
+        "status": "string",
+        "recommendation": "string"
+      },
+      "headings": {
+        "status": "string",
+        "recommendation": "string"
+      }
+    },
+    "readability": {
+      "score": "number",
+      "grade": "string",
+      "details": "string"
+    },
+    "recommendations": [
+      {
+        "priority": "string",
+        "category": "string",
+        "action": "string",
+        "impact": "string"
+      }
+    ]
+  },
+  "example_response": {
+    "overall_score": 0,
+    "keyword_analysis": {
+      "primary_keywords": [
+        {
+          "keyword": "sample string",
+          "density": "sample string",
+          "relevance": "sample string"
+        }
+      ],
+      "secondary_keywords": [
+        {
+          "keyword": "sample string",
+          "density": "sample string",
+          "relevance": "sample string"
+        }
+      ]
+    },
+    "meta_evaluation": {
+      "title_tag": {
+        "status": "sample string",
+        "recommendation": "sample string"
+      },
+      "meta_description": {
+        "status": "sample string",
+        "recommendation": "sample string"
+      },
+      "headings": {
+        "status": "sample string",
+        "recommendation": "sample string"
+      }
+    },
+    "readability": {
+      "score": 0,
+      "grade": "sample string",
+      "details": "sample string"
+    },
+    "recommendations": [
+      {
+        "priority": "sample string",
+        "category": "sample string",
+        "action": "sample string",
+        "impact": "sample string"
+      }
+    ]
+  }
+}

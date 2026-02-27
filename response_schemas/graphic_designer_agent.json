@@ -1,0 +1,29 @@
+{
+  "agent_name": "Graphic Designer Agent",
+  "agent_id": "69a1d4c364718f82ff22f3ba",
+  "agent_type": "image",
+  "accessor": "json",
+  "has_module_outputs": true,
+  "response_schema": {
+    "type": "object",
+    "properties": {
+      "description": { "type": "string" },
+      "design_rationale": { "type": "string" },
+      "suggested_dimensions": { "type": "string" },
+      "usage_tips": { "type": "array", "items": { "type": "string" } }
+    },
+    "required": ["description", "design_rationale", "suggested_dimensions", "usage_tips"],
+    "additionalProperties": false
+  },
+  "sample_response": {
+    "description": "A modern, minimalist social media banner featuring a gradient background transitioning from deep navy blue to vibrant teal. The composition includes bold sans-serif typography reading 'Elevate Your Brand' with a subtle geometric pattern overlay. A clean white logo placeholder sits in the lower right corner with ample negative space for visual breathing room.",
+    "design_rationale": "The navy-to-teal gradient conveys professionalism while remaining visually engaging. Minimalist design ensures the message is the focal point. Sans-serif typography (Montserrat style) communicates modernity and clarity. The geometric pattern adds visual texture without competing with the text. High contrast between white text and dark background ensures readability across devices.",
+    "suggested_dimensions": "1200x628px (optimized for LinkedIn and Facebook shared links, also works well for Twitter cards)",
+    "usage_tips": [
+      "Export at 2x resolution (2400x1256px) for crisp display on retina/high-DPI screens",
+      "Add your brand logo in the lower-right placeholder area to maintain brand consistency",
+      "This design works well as a series -- change the headline text while keeping the gradient and layout for campaign consistency",
+      "For Instagram Stories, crop to 1080x1920px keeping the text centered in the safe zone"
+    ]
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "agent_name": "SEO Analysis Agent",
+  "agent_id": "69a1d4c3030dec256cffea39",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "object",
+    "properties": {
+      "overall_score": { "type": "number" },
+      "keyword_analysis": {
+        "type": "object",
+        "properties": {
+          "primary_keywords": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "keyword": { "type": "string" },
+                "density": { "type": "string" },
+                "relevance": { "type": "string" }
+              },
+              "required": ["keyword", "density", "relevance"],
+              "additionalProperties": false
+            }
+          },
+          "secondary_keywords": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "keyword": { "type": "string" },
+                "density": { "type": "string" },
+                "relevance": { "type": "string" }
+              },
+              "required": ["keyword", "density", "relevance"],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": ["primary_keywords", "secondary_keywords"],
+        "additionalProperties": false
+      },
+      "meta_evaluation": {
+        "type": "object",
+        "properties": {
+          "title_tag": {
+            "type": "object",
+            "properties": {
+              "status": { "type": "string" },
+              "recommendation": { "type": "string" }
+            },
+            "required": ["status", "recommendation"],
+            "additionalProperties": false
+          },
+          "meta_description": {
+            "type": "object",
+            "properties": {
+              "status": { "type": "string" },
+              "recommendation": { "type": "string" }
+            },
+            "required": ["status", "recommendation"],
+            "additionalProperties": false
+          },
+          "headings": {
+            "type": "object",
+            "properties": {
+              "status": { "type": "string" },
+              "recommendation": { "type": "string" }
+            },
+            "required": ["status", "recommendation"],
+            "additionalProperties": false
+          }
+        },
+        "required": ["title_tag", "meta_description", "headings"],
+        "additionalProperties": false
+      },
+      "readability": {
+        "type": "object",
+        "properties": {
+          "score": { "type": "number" },
+          "grade": { "type": "string" },
+          "details": { "type": "string" }
+        },
+        "required": ["score", "grade", "details"],
+        "additionalProperties": false
+      },
+      "recommendations": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "priority": { "type": "string" },
+            "category": { "type": "string" },
+            "action": { "type": "string" },
+            "impact": { "type": "string" }
+          },
+          "required": ["priority", "category", "action", "impact"],
+          "additionalProperties": false
+        }
+      }
+    },
+    "required": ["overall_score", "keyword_analysis", "meta_evaluation", "readability", "recommendations"],
+    "additionalProperties": false
+  },
+  "sample_response": {
+    "overall_score": 72,
+    "keyword_analysis": {
+      "primary_keywords": [
+        { "keyword": "digital marketing", "density": "2.4%", "relevance": "High" },
+        { "keyword": "content strategy", "density": "1.8%", "relevance": "High" }
+      ],
+      "secondary_keywords": [
+        { "keyword": "SEO optimization", "density": "0.9%", "relevance": "Medium" },
+        { "keyword": "social media marketing", "density": "0.7%", "relevance": "Medium" },
+        { "keyword": "brand awareness", "density": "0.5%", "relevance": "Low" }
+      ]
+    },
+    "meta_evaluation": {
+      "title_tag": {
+        "status": "Good",
+        "recommendation": "Title is 58 characters, within the optimal 50-60 range. Consider adding a power word like 'Ultimate' or 'Essential' for higher CTR."
+      },
+      "meta_description": {
+        "status": "Needs Improvement",
+        "recommendation": "Meta description is 180 characters, exceeding the 155-character limit. Trim to avoid truncation in search results and include a clear call to action."
+      },
+      "headings": {
+        "status": "Good",
+        "recommendation": "Proper H1-H3 hierarchy detected. Consider adding an H2 for the FAQ section to improve content structure and featured snippet eligibility."
+      }
+    },
+    "readability": {
+      "score": 68,
+      "grade": "B",
+      "details": "Content reads at an 8th-grade level, which is appropriate for a general audience. Some paragraphs exceed 150 words and could be broken up. Average sentence length of 22 words is slightly high; aim for 15-20 words."
+    },
+    "recommendations": [
+      {
+        "priority": "high",
+        "category": "Meta Tags",
+        "action": "Shorten meta description to 155 characters and include primary keyword within the first 60 characters",
+        "impact": "Can improve click-through rate by 15-20% from search results"
+      },
+      {
+        "priority": "high",
+        "category": "Content Structure",
+        "action": "Add internal links to at least 3 related articles to improve site navigation and distribute link equity",
+        "impact": "Improves crawlability and can boost page authority by 10-15%"
+      },
+      {
+        "priority": "medium",
+        "category": "Keywords",
+        "action": "Increase secondary keyword 'SEO optimization' density to 1.2-1.5% by adding it to subheadings and image alt text",
+        "impact": "Can improve ranking for long-tail keyword variations"
+      },
+      {
+        "priority": "low",
+        "category": "Readability",
+        "action": "Break paragraphs longer than 100 words into smaller chunks and use bullet points for lists",
+        "impact": "Reduces bounce rate and improves time on page"
+      }
+    ]
+  }
+}

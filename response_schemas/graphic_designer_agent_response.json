@@ -1,0 +1,32 @@
+{
+  "agent_name": "Graphic Designer Agent",
+  "agent_id": "69a1d4c364718f82ff22f3ba",
+  "description": "Generates AI marketing graphics based on user creative briefs. Produces visuals for social media posts, banners, thumbnails, and ad creatives based on described style, dimensions, and brand direction.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "description": "string",
+    "design_rationale": "string",
+    "suggested_dimensions": "string",
+    "usage_tips": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "description": "sample string",
+    "design_rationale": "sample string",
+    "suggested_dimensions": "sample string",
+    "usage_tips": [
+      "sample string"
+    ]
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/image.png"
+      }
+    ]
+  }
+}

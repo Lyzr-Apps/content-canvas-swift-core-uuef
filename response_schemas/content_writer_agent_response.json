@@ -1,0 +1,30 @@
+{
+  "agent_name": "Content Writer Agent",
+  "agent_id": "69a1d4c2836a1f12ace3f5ec",
+  "description": "Generates platform-specific social media and blog content. Takes a topic, target platform, and tone as input, then produces optimized copy tailored to the platform's format, character limits, and audience expectations (e.g., hashtags for Instagram, threads for Twitter, professional tone for LinkedIn).",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "platform": "string",
+    "content": "string",
+    "character_count": "number",
+    "hashtags": [
+      "string"
+    ],
+    "tips": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "platform": "sample string",
+    "content": "sample string",
+    "character_count": 0,
+    "hashtags": [
+      "sample string"
+    ],
+    "tips": [
+      "sample string"
+    ]
+  }
+}

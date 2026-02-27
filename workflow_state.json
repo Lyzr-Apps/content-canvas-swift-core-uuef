@@ -1,0 +1,54 @@
+{
+  "app_name": "Marketing Command Center",
+  "created_at": "2026-02-27",
+  "agents": {
+    "content_writer_agent": {
+      "agent_id": "69a1d4c2836a1f12ace3f5ec",
+      "name": "Content Writer Agent",
+      "agent_type": "json",
+      "provider": "perplexity",
+      "model": "sonar-pro",
+      "has_module_outputs": false,
+      "image_output_config": null,
+      "voice_config": null,
+      "file_output": false
+    },
+    "seo_analysis_agent": {
+      "agent_id": "69a1d4c3030dec256cffea39",
+      "name": "SEO Analysis Agent",
+      "agent_type": "json",
+      "provider": "perplexity",
+      "model": "sonar-pro",
+      "has_module_outputs": false,
+      "image_output_config": null,
+      "voice_config": null,
+      "file_output": false
+    },
+    "graphic_designer_agent": {
+      "agent_id": "69a1d4c364718f82ff22f3ba",
+      "name": "Graphic Designer Agent",
+      "agent_type": "image",
+      "provider": "google",
+      "model": "gemini-2.5-pro",
+      "has_module_outputs": true,
+      "image_output_config": {
+        "model": "dall-e-3"
+      },
+      "voice_config": null,
+      "file_output": false
+    }
+  },
+  "workflow": {
+    "nodes": [
+      { "id": "input_node", "type": "Input", "label": "User Input", "nodeCategory": "input" },
+      { "id": "content_writer_agent", "type": "Agent", "label": "Content Writer Agent", "nodeCategory": "agent" },
+      { "id": "seo_analysis_agent", "type": "Agent", "label": "SEO Analysis Agent", "nodeCategory": "agent" },
+      { "id": "graphic_designer_agent", "type": "Agent", "label": "Graphic Designer Agent", "nodeCategory": "agent" }
+    ],
+    "edges": [
+      { "source": "input_node", "target": "content_writer_agent" },
+      { "source": "input_node", "target": "seo_analysis_agent" },
+      { "source": "input_node", "target": "graphic_designer_agent" }
+    ]
+  }
+}

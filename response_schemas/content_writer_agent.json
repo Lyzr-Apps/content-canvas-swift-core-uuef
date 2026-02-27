@@ -1,0 +1,30 @@
+{
+  "agent_name": "Content Writer Agent",
+  "agent_id": "69a1d4c2836a1f12ace3f5ec",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "object",
+    "properties": {
+      "platform": { "type": "string" },
+      "content": { "type": "string" },
+      "character_count": { "type": "number" },
+      "hashtags": { "type": "array", "items": { "type": "string" } },
+      "tips": { "type": "array", "items": { "type": "string" } }
+    },
+    "required": ["platform", "content", "character_count", "hashtags", "tips"],
+    "additionalProperties": false
+  },
+  "sample_response": {
+    "platform": "LinkedIn",
+    "content": "The future of marketing isn't about shouting louder -- it's about listening better.\n\nIn 2025, brands that leverage AI-powered customer insights are seeing 3x higher engagement rates. Here's what the data tells us:\n\n1. Personalization drives 80% of consumer decisions\n2. Video content generates 5x more engagement than static posts\n3. Authenticity beats polish every time\n\nThe brands winning today aren't just creating content -- they're creating conversations.\n\nWhat's your biggest marketing challenge this quarter? Drop it in the comments and let's brainstorm solutions together.\n\n#DigitalMarketing #MarketingStrategy #AI #ContentMarketing #BrandGrowth",
+    "character_count": 612,
+    "hashtags": ["#DigitalMarketing", "#MarketingStrategy", "#AI", "#ContentMarketing", "#BrandGrowth"],
+    "tips": [
+      "Post between 8-10 AM on weekdays for maximum LinkedIn visibility",
+      "Use a hook in the first two lines since LinkedIn truncates after 3 lines",
+      "Tag relevant industry leaders to boost reach and engagement"
+    ]
+  }
+}
